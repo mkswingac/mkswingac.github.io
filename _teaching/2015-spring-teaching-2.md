@@ -1,20 +1,13 @@
 ---
-title: "Teaching experience 2"
+title: "Tutor, Specific Data Analysis II"
 collection: teaching
-type: "Workshop"
+type: "Graduate course"
 permalink: /teaching/2015-spring-teaching-1
-venue: "University 1, Department"
-date: 2015-01-01
-location: "City, Country"
+venue: "Justus-Liebig-Universität Gießen"
+date: "WiSe 2023/24, WiSe 2022/23"
+location: "Germany"
 ---
 
-This is a description of a teaching experience. You can use markdown like any other post.
+A 3rd semester course on advanced statistical techniques for movement data analysis in the MSc programme "Human Movement Analytics-Biomechanics, Motor Control, and Learning".
 
-Heading 1
-======
 
-Heading 2
-======
-
-Heading 3
-======
