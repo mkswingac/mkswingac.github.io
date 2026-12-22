@@ -1,14 +1,14 @@
 ---
-title: "Paper Title Number 3"
+title: "Cognitive Analysis of Mental States of People According to Ethical Decisions Using Deep Learning Approach."
 collection: publications
-category: manuscripts
-permalink: /publication/2015-10-01-paper-title-number-3
-excerpt: 'This paper is about the number 3. The number 4 is left for future work.'
-date: 2015-10-01
-venue: 'Journal 1'
+category: conferences
+permalink: /publication/ijcnn-paper
+# excerpt: 'This paper is about the number 3. The number 4 is left for future work.'
+date: 2020-10-01
+venue: 'International Joint Conference on Neural Networks (IJCNN 2020)'
 # slidesurl: 'https://academicpages.github.io/files/slides3.pdf'
-paperurl: 'https://academicpages.github.io/files/paper3.pdf'
-citation: 'Your Name, You. (2015). &quot;Paper Title Number 3.&quot; <i>Journal 1</i>. 1(3).'
+paperurl: 'https://ieeexplore.ieee.org/abstract/document/9207348'
+citation: 'Dewan, D., Ghosh, L., Chakraborty, B., Chowdhury, A., Konar, A., & Nagar, A. K. (2020, July). Cognitive analysis of mental states of people according to ethical decisions using deep learning approach. In 2020 International Joint Conference on Neural Networks (IJCNN) (pp. 1-8). IEEE.'
 ---
 
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
+
