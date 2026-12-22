@@ -2,9 +2,10 @@
 title: "Tutor, Specific Data Analysis I"
 collection: teaching
 type: "Graduate course"
-permalink: /teaching/2014-spring-teaching-1
+permalink: /teaching/specific-data-analysis-1
 venue: "Justus-Liebig-Universität Gießen"
-date: "SoSe 2024"
+term: "SoSe 2024"
+# date: "SoSe 2024"
 location: "Germany"
 ---
 

@@ -2,9 +2,10 @@
 title: "Tutor, Specific Data Analysis II"
 collection: teaching
 type: "Graduate course"
-permalink: /teaching/2015-spring-teaching-1
+permalink: /teaching/specific-data-analysis-2
 venue: "Justus-Liebig-Universität Gießen"
-date: "WiSe 2023/24, WiSe 2022/23"
+term: "WiSe 2023/24, WiSe 2022/23"
+# date: "WiSe 2023/24, WiSe 2022/23"
 location: "Germany"
 ---
 
