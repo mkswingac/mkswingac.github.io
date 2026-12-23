@@ -278,3 +278,13 @@
 @media (max-width: 500px) {
   .pub-thumb { flex-basis: 90px; width: 90px; height: 60px; }
 }
+
+.pub-authors {
+  margin-bottom: 0.25em;
+}
+
+.pub-award {
+  font-weight: bold;
+
+  .fa-trophy { color: #d4a017; }
+}
