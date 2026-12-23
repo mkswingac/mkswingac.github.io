@@ -1,5 +1,7 @@
 ---
 title: "Catch, Throw, Repeat: Planning for Human--Robot Partner Juggling."
+header:
+  teaser: partner_3_ball_scene_anonymous.png
 collection: publications
 category: conferences
 permalink: /publication/iros-paper

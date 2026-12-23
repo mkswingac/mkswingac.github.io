@@ -1,5 +1,7 @@
 ---
-title: "Exploration of Face-Perceptual Ability by EEG Induced Deep Learning Algorithm. "
+title: "Exploration of Face-Perceptual Ability by EEG Induced Deep Learning Algorithm."
+header:
+  teaser: bspc.png
 collection: publications
 category: manuscripts
 permalink: /publication/bspc-paper

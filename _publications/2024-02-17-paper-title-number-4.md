@@ -1,5 +1,7 @@
 ---
 title: "Brain-Connectivity Analysis to Differentiate Phasmophobic and Non-phasmophobic: An EEG Study."
+header:
+  teaser: miua.png
 collection: publications
 category: conferences
 permalink: /publication/miua-paper

@@ -1,5 +1,7 @@
 ---
 title: "The Earlier You Know, the Smoother You Act: Anticipatory Control in Solo and Dyadic Juggling."
+header:
+  teaser: juggling.png
 collection: publications
 category: manuscripts
 permalink: /publication/exp-brain-res-paper

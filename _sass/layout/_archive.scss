@@ -243,3 +243,31 @@
     }
   }
 }
+
+/* Publication thumbnails */
+.pub-item {
+  display: flex;
+  gap: 1.25em;
+  align-items: flex-start;
+}
+
+.pub-thumb {
+  flex: 0 0 170px;
+
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid $border-color;
+  }
+}
+
+.pub-body {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .pub-item { flex-direction: column; }
+  .pub-thumb { flex-basis: auto; max-width: 260px; }
+}

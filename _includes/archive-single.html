@@ -14,6 +14,14 @@
 
 <div class="{{ include.type | default: "list" }}__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    {% if post.collection == 'publications' and post.header.teaser %}
+    <div class="pub-item">
+      <div class="pub-thumb">
+        <img src="{% if post.header.teaser contains '://' %}{{ post.header.teaser }}{% else %}{{ base_path }}/images/{{ post.header.teaser }}{% endif %}" alt="Thumbnail for {{ post.title | strip_html }}">
+      </div>
+      <div class="pub-body">
+    {% endif %}
+    
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
         <img src=
@@ -58,6 +66,10 @@
         slidesurl=post.slidesurl
         bibtexurl=post.bibtexurl
     %}    
-
+    
+    {% if post.collection == 'publications' and post.header.teaser %}
+      </div>
+    </div>
+    {% endif %}
   </article>
 </div>

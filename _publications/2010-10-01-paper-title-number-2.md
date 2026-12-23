@@ -1,5 +1,7 @@
 ---
 title: "Brain Connectivity Analysis in Color-Perception Problem Using Convergent Cross Mapping Technique."
+header:
+  teaser: socpros.png
 collection: publications
 category: conferences
 permalink: /publication/socpros-paper

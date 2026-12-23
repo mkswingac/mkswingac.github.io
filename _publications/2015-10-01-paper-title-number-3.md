@@ -1,5 +1,7 @@
 ---
 title: "Cognitive Analysis of Mental States of People According to Ethical Decisions Using Deep Learning Approach."
+header:
+  teaser: bspc.png
 collection: publications
 category: conferences
 permalink: /publication/ijcnn-paper

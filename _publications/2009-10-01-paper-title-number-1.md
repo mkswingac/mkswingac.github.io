@@ -1,5 +1,7 @@
 ---
 title: "A Dynamical Phase Synchronization Based Approach to Study the Effects of Long-Term Alcoholism on Functional Connectivity Dynamics."
+header:
+  teaser: premi.png
 collection: publications
 category: conferences
 permalink: /publication/premi-paper
