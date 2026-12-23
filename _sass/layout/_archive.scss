@@ -247,17 +247,23 @@
 /* Publication thumbnails */
 .pub-item {
   display: flex;
-  gap: 1.25em;
+  gap: 1em;
   align-items: flex-start;
 }
 
 .pub-thumb {
-  flex: 0 0 170px;
+  flex: 0 0 120px;
+  width: 120px;
+  height: 80px;
+
+  a { display: block; height: 100%; }
 
   img {
     width: 100%;
-    height: auto;
-    border-radius: 4px;
+    height: 100%;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 3px;
     border: 1px solid var(--global-border-color);
   }
 }
@@ -265,9 +271,10 @@
 .pub-body {
   flex: 1;
   min-width: 0;
+
+  .archive__item-title { margin-top: 0; }
 }
 
-@media (max-width: 600px) {
-  .pub-item { flex-direction: column; }
-  .pub-thumb { flex-basis: auto; max-width: 260px; }
+@media (max-width: 500px) {
+  .pub-thumb { flex-basis: 90px; width: 90px; height: 60px; }
 }
