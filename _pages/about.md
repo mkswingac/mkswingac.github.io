@@ -1,11 +1,12 @@
 ---
 permalink: /
-title: "Hello there!"
+title: ""
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
+# Hello there!
 
 Thank you for visiting my page!
 
