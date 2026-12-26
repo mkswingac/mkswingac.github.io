@@ -1,12 +1,12 @@
 ---
 permalink: /
-title: ""
+title: "Abir Chowdhury"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
-# Hello there!
+Hello there!
 
 Thank you for visiting my page!
 
